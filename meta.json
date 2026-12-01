@@ -1,0 +1,23 @@
+{
+  "description": "How to learn competitive programming in 2027: a free roadmap from first problem to Codeforces Expert and beyond, with topic order, CSES, USACO Guide, AtCoder and CP-Algorithms resources, practice and contest strategy, plus tested Python and C++ templates.",
+  "topics": [
+    "competitive-programming",
+    "codeforces",
+    "algorithms",
+    "data-structures",
+    "dynamic-programming",
+    "icpc",
+    "usaco",
+    "atcoder",
+    "cses",
+    "roadmap",
+    "cpp",
+    "python",
+    "algorithm",
+    "leetcode",
+    "data-structure",
+    "programming-contests",
+    "acm-icpc"
+  ],
+  "pages": true
+}

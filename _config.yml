@@ -1,0 +1,6 @@
+title: "How to Learn Competitive Programming: The Complete 2027 Roadmap"
+description: "How to learn competitive programming in 2027: a free roadmap from first problem to Codeforces Expert and beyond, with topic order, CSES, USACO Guide, AtCoder and CP-Algorithms resources, practice and contest strategy, plus tested Python and C++ templates."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
